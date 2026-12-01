@@ -8,9 +8,10 @@
   <version>1.0</version>
   <packaging>war</packaging>
 
-  <properties>
+   <properties>
     <maven.compiler.release>17</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <failOnMissingWebXml>false</failOnMissingWebXml>
   </properties>
 
   <build>
